@@ -1,0 +1,20 @@
+Num numero;
+Cad cadena;
+
+Si(var <= 5 | var ! 5 & var ==3){
+Lec(variable);
+}
+No {
+Imp("Cadena" + x + 5.3);
+}
+
+Cuando (5: 7, 5){
+numero = 5 +6 *6 /8 -4;
+cadena = "Hola mundo"; 
+}
+
+
+
+
+
+

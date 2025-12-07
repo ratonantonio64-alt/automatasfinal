@@ -1,0 +1,13 @@
+Imp("Hola" + x + 21);
+Si(variable > var){
+Imp("");
+}
+
+
+
+
+
+
+
+
+
