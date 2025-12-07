@@ -37,7 +37,7 @@ public class Lexico {
         {";", "Punto y coma", "18"},
         {".", "Punto", "19"},
         {"#", "Gato", "20"},
-        {"=", "Igual", "22"}
+        {"=", "igual", "22"}
     };
 
     public Lexico Etiquetar(String palabra) {
